@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Weapon_Drone
   m_EditorClassIdentifier: 
   _abilityName: drone
-  _abilityCaption: 无人机
-  _abilityDescription: 无人机
+  _abilityCaption: 冰晶无人机
+  _abilityDescription: 冰晶无人机
   _unlockedByDefault: 0
   _abilityIcon: {fileID: 21300000, guid: 1823cd4442f9ccc4fa66bdade00cbe3f, type: 3}
   _weapon: {fileID: 524596128395519605, guid: 46619bcc68c891d43afb326f51dce972, type: 3}

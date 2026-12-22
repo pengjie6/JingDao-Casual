@@ -19,32 +19,32 @@ MonoBehaviour:
     LifeTime: 4
     Cooldown: 6
     RotationSpeed: -250
-    DescriptionInLevelUp: +1 搅拌机
+    DescriptionInLevelUp: +1 极光冰旋
   - Level: 2
     BladesCount: 2
     BlenderCount: 1
     LifeTime: 5
     Cooldown: 6
     RotationSpeed: -250
-    DescriptionInLevelUp: +1 刀片
+    DescriptionInLevelUp: +1 冰刃
   - Level: 3
     BladesCount: 2
     BlenderCount: 2
     LifeTime: 5
     Cooldown: 6
     RotationSpeed: -250
-    DescriptionInLevelUp: +1 搅拌机
+    DescriptionInLevelUp: +1 极光冰旋
   - Level: 4
     BladesCount: 3
     BlenderCount: 2
     LifeTime: 5
     Cooldown: 6
     RotationSpeed: -250
-    DescriptionInLevelUp: +1 刀片
+    DescriptionInLevelUp: +1 冰刃
   - Level: 5
     BladesCount: 3
     BlenderCount: 3
     LifeTime: 5
     Cooldown: 5
     RotationSpeed: -250
-    DescriptionInLevelUp: +1 搅拌机
+    DescriptionInLevelUp: +1 极光冰旋

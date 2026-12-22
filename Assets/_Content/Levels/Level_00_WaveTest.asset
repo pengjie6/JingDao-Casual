@@ -13,22 +13,22 @@ MonoBehaviour:
   m_Name: Level_00_WaveTest
   m_EditorClassIdentifier: 
   IsBossWave: 0
-  WaveCaption: 波次
+  WaveCaption: 雪怪波次
   TimeFromPrevWaveToStart: 0
   Duration: 200
   EnemiesOnLevel:
   - Time: 0
     MaxEnemiesCountOnLevel: 2
     EnemiesInLevels:
-    - EnemyName: pea
+    - EnemyName: snowball
       Percent: 100
   - Time: 150
     MaxEnemiesCountOnLevel: 10
     EnemiesInLevels:
-    - EnemyName: pea
+    - EnemyName: snowball
       Percent: 30
-    - EnemyName: tomato
+    - EnemyName: snowfruit
       Percent: 40
-    - EnemyName: pickle
+    - EnemyName: icepop
       Percent: 30
   EnemiesBurst: []

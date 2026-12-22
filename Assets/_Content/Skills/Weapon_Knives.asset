@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Weapon_Knives
   m_EditorClassIdentifier: 
   _abilityName: orbital_knives
-  _abilityCaption: 飞刀
+  _abilityCaption: 冰晶飞刀
   _abilityDescription: 
   _unlockedByDefault: 1
   _abilityIcon: {fileID: 21300000, guid: d12a5ef2ffe629b408bf11e67915307c, type: 3}

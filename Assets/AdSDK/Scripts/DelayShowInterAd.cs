@@ -2,7 +2,7 @@ using System.Collections;
 using UnityEngine;
 
 /// <summary>
-/// 游戏暂停后延时3秒展示插屏广告
+/// 结算界面显示后延时展示插屏广告；界面隐藏或回到大厅时自动取消。
 /// </summary>
 public class DelayShowInterAd : MonoBehaviour
 {
@@ -14,8 +14,13 @@ public class DelayShowInterAd : MonoBehaviour
         if (delay != null)
         {
             StopCoroutine(delay);
+            delay = null;
         }
-        Debug.Log($"游戏结束，{delayTime}秒后展示插屏广告");
+
+        // 大厅里两个结算界面初始化隐藏时会触发 OnEnable，这里不启动计时，避免误播插屏
+        if (IsInLobby())
+            return;
+
         delay = StartCoroutine(ShowInterAd());
     }
 
@@ -23,16 +28,30 @@ public class DelayShowInterAd : MonoBehaviour
     {
         if (delay != null)
         {
-            Debug.Log("游戏继续，取消插屏广告展示");
             StopCoroutine(delay);
             delay = null;
         }
     }
 
-   private IEnumerator ShowInterAd()
+    private static bool IsInLobby()
+    {
+        var ui = _Content.InGame.Managers.UIManager.Instance;
+        return ui != null && ui.MainMenu != null && ui.MainMenu.IsShown;
+    }
+
+    private IEnumerator ShowInterAd()
     {
         yield return new WaitForSecondsRealtime(delayTime);
-        Debug.Log("计时结束，展示插屏广告");
+        // 等待期间若已回到大厅或界面被隐藏，不再展示
+        if (!gameObject.activeInHierarchy || IsInLobby())
+            yield break;
+
+        if (AdManager.Instance == null)
+        {
+            Debug.LogWarning("[插屏] AdManager 未初始化，跳过本次插屏");
+            yield break;
+        }
+
         AdManager.Instance.ShowInterstitialAd();
     }
 }

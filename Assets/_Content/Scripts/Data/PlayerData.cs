@@ -354,7 +354,7 @@ namespace _Content.Data
 
 		public void AddSauce(int amount)
 		{
-			CurrentSauce = amount;
+			CurrentSauce += amount;
 			Save();
 		}
 

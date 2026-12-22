@@ -21,7 +21,7 @@ MonoBehaviour:
     Time: 0.6
     TimeForOneSlice: 0.5
     Cooldown: 4
-    DescriptionInLevelUp: 武士刀
+    DescriptionInLevelUp: 霜刃
   - Level: 2
     SlicesCount: 2
     Angle: 130
@@ -29,7 +29,7 @@ MonoBehaviour:
     Time: 1.6
     TimeForOneSlice: 0.5
     Cooldown: 4
-    DescriptionInLevelUp: + 斩击
+    DescriptionInLevelUp: + 冰斩
   - Level: 3
     SlicesCount: 2
     Angle: 160
@@ -45,7 +45,7 @@ MonoBehaviour:
     Time: 2.4
     TimeForOneSlice: 0.5
     Cooldown: 4
-    DescriptionInLevelUp: + 斩击
+    DescriptionInLevelUp: + 冰斩
   - Level: 5
     SlicesCount: 3
     Angle: 180
@@ -53,4 +53,4 @@ MonoBehaviour:
     Time: 2.5
     TimeForOneSlice: 0.5
     Cooldown: 3
-    DescriptionInLevelUp: '- 冷却时间'
+    DescriptionInLevelUp: '- 寒霜冷却'

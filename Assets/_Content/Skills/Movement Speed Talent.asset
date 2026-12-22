@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Movement Speed Talent
   m_EditorClassIdentifier: 
   _abilityName: movement
-  _abilityCaption: 移动速度
+  _abilityCaption: 雪靴疾行
   _abilityDescription: 
   _unlockedByDefault: 1
   _abilityIcon: {fileID: 21300000, guid: ad7c42e05dfc3419da1e32fa50443e12, type: 3}

@@ -56,6 +56,6 @@ Material:
     - _QueueOffset: 0
     - _Tiling: 0.1
     m_Colors:
-    - _Add_Color: {r: 0.054823738, g: 0.3962264, b: 0.21950033, a: 1}
-    - _Main_Color: {r: 0.03137255, g: 0.5019608, b: 0.2901961, a: 1}
+    - _Add_Color: {r: 0.90, g: 0.97, b: 1.0, a: 1}
+    - _Main_Color: {r: 0.68, g: 0.87, b: 0.98, a: 1}
   m_BuildTextureStacks: []

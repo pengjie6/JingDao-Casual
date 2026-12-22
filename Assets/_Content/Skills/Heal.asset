@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Heal
   m_EditorClassIdentifier: 
   _abilityName: heal
-  _abilityCaption: 治疗
+  _abilityCaption: 雪莲治疗
   _abilityIcon: {fileID: 21300000, guid: 6fd0b649401ca5b419a5ebf5df170c0f, type: 3}

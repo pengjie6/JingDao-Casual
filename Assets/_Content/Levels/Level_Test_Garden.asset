@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54b69d6f077d4daf95db46a7398fb7e3, type: 3}
   m_Name: Level_Test_Garden
   m_EditorClassIdentifier: 
-  _levelName: Level 1
+  _levelName: 雪原关卡 1
   _levelNumber: 1
-  _levelCaption: 花园
+  _levelCaption: 初雪平原
   _levelIcon: {fileID: 0}
   _sceneName: Garden
   _enemyWave:

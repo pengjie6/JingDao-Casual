@@ -61,7 +61,11 @@ namespace _Content.InGame.Characters.Weapons
 			_weaponLevel = weaponLevel;
 			foreach (var knight in _currentKnights)
 			{
-				Destroy(knight.gameObject);
+				if (knight != null)
+				{
+					knight.transform.DOKill();
+					Destroy(knight.gameObject);
+				}
 			}
 
 			_currentKnights.Clear();
@@ -124,8 +128,16 @@ namespace _Content.InGame.Characters.Weapons
 		{
 			foreach (var knife in _currentKnights)
 			{
+				if (knife == null)
+					continue;
+				knife.transform.DOKill();
 				knife.transform.DOScale(Vector3.zero, 0.5f)
-					.OnComplete(() => knife.SetActive(false));
+					.SetLink(knife.gameObject, LinkBehaviour.KillOnDestroy)
+					.OnComplete(() =>
+					{
+						if (knife != null)
+							knife.SetActive(false);
+					});
 			}
 
 			_knivesShown = false;
@@ -136,8 +148,12 @@ namespace _Content.InGame.Characters.Weapons
 		{
 			foreach (var knife in _currentKnights)
 			{
+				if (knife == null)
+					continue;
 				knife.SetActive(true);
-				knife.transform.DOScale(Vector3.one, 0.5f);
+				knife.transform.DOKill();
+				knife.transform.DOScale(Vector3.one, 0.5f)
+					.SetLink(knife.gameObject, LinkBehaviour.KillOnDestroy);
 			}
 
 			_knivesShown = true;

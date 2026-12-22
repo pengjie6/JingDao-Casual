@@ -74,6 +74,7 @@ namespace _Content.InGame.Characters.Weapons
 			{
 				_destroyed = true;
 				transform.DOScale(Vector3.zero, 0.5f)
+					.SetLink(gameObject, LinkBehaviour.KillOnDestroy)
 					.OnComplete(() => Destroy(gameObject));
 			}
 		}

@@ -1,4 +1,5 @@
 using System;
+using _Content.Data;
 using _Content.InGame.Managers;
 using UnityEngine;
 using UnityEngine.UI;
@@ -64,7 +65,7 @@ public class AdConfirm : MonoBehaviour
         btnConfirm?.onClick.AddListener(this.OnConfirm);
     }
 
-    /// <summary>默认用途：看完广告给玩家加一次复活机会，并弹提示。</summary>
+    /// <summary>默认用途：复活库存未满 +1 次；已满则发冰晶兜底，保证广告不白看。</summary>
     private static void GrantReviveChance()
     {
         if (GameplayManager.Instance == null)
@@ -81,8 +82,15 @@ public class AdConfirm : MonoBehaviour
         }
         else
         {
-            // 已经攒满上限，广告看完了也不能白看，得让玩家知道为什么没加
-            UiToast.Show($"复活次数已满（上限 {GameplayManager.MaxReviveChances} 次）");
+            // 复活库存已满：改发冰晶兜底，广告不能白看
+            if (PlayerData.Instance == null)
+            {
+                Debug.LogError("[广告] 场景里没有 PlayerData，无法发放冰晶");
+                return;
+            }
+            PlayerData.Instance.AddSauce(50);
+            UiToast.Show($"复活次数已满（上限 {GameplayManager.MaxReviveChances} 次），冰晶 +50（现有 {PlayerData.Instance.CurrentSauce}）");
+            Debug.Log($"[广告] 复活已满，发放冰晶 50，当前冰晶 {PlayerData.Instance.CurrentSauce}");
         }
     }
 

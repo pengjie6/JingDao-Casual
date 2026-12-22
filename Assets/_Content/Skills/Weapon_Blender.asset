@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Weapon_Blender
   m_EditorClassIdentifier: 
   _abilityName: spinner
-  _abilityCaption: 搅拌机
+  _abilityCaption: 极光冰旋
   _abilityDescription: 
   _unlockedByDefault: 1
   _abilityIcon: {fileID: 21300000, guid: feb7000bdfdde2d4a9aac1852d28ec23, type: 3}

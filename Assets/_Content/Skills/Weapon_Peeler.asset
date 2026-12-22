@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Weapon_Peeler
   m_EditorClassIdentifier: 
   _abilityName: Slicer
-  _abilityCaption: 削皮刀
+  _abilityCaption: 冰镐
   _abilityDescription: 
   _unlockedByDefault: 1
   _abilityIcon: {fileID: 21300000, guid: 57ea28f316b4ac9418cf3f86705b6fec, type: 3}

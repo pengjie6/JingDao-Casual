@@ -214,7 +214,7 @@ GameObject:
   - component: {fileID: 7655523302297184027}
   - component: {fileID: 7655523302297184026}
   m_Layer: 0
-  m_Name: ENEMY_ChickenLeg_Dash
+  m_Name: ENEMY_Snowbird_Dash
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -322,7 +322,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7347b1b27fdc4ba5a57bea8e31a8390d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _enemyId: chickenleg_dash
+  _enemyId: snowbird_dash
   _hitParticleSystem: {fileID: 6990013078269288230, guid: d54a5ba0fdfedac4eb9c3a539cd85321,
     type: 3}
   _deathParticleSystem: {fileID: 8066717255290394439, guid: dbff0ab120221344a965d596cb3cf1d5,
@@ -650,7 +650,7 @@ MonoBehaviour:
           TargetBPM: 120
         Owner: {fileID: 2096136110081337646}
         DebugActive: 0
-        _enemyId: chickenleg
+        _enemyId: snowbird
 --- !u!1 &2096136110115272299
 GameObject:
   m_ObjectHideFlags: 0
@@ -908,7 +908,7 @@ MonoBehaviour:
           TargetBPM: 120
         Owner: {fileID: 2096136110115272298}
         DebugActive: 0
-        _enemyId: chickenleg
+        _enemyId: snowbird
 --- !u!1 &2096136110155947057
 GameObject:
   m_ObjectHideFlags: 0
@@ -1195,6 +1195,21 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 3dae5d9a9cc6b5e43831dcaa6d515228,
         type: 3}
       propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 04496510ab6737e408f4f9e541dc4063, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 3dae5d9a9cc6b5e43831dcaa6d515228,
+        type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 04496510ab6737e408f4f9e541dc4063, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 3dae5d9a9cc6b5e43831dcaa6d515228,
+        type: 3}
+      propertyPath: m_Materials.Array.data[2]
+      value: 
+      objectReference: {fileID: 2100000, guid: 04496510ab6737e408f4f9e541dc4063, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 3dae5d9a9cc6b5e43831dcaa6d515228,
+        type: 3}
+      propertyPath: m_Materials.Array.data[3]
       value: 
       objectReference: {fileID: 2100000, guid: 04496510ab6737e408f4f9e541dc4063, type: 2}
     - target: {fileID: 919132149155446097, guid: 3dae5d9a9cc6b5e43831dcaa6d515228,

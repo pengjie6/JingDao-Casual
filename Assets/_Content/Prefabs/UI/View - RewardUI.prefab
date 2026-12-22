@@ -91,6 +91,7 @@ GameObject:
   - component: {fileID: 1299468459109217765}
   - component: {fileID: 2887140768055195090}
   - component: {fileID: 4213211846778976034}
+  - component: {fileID: 9000000000000000101}
   m_Layer: 0
   m_Name: View - RewardUI
   m_TagString: Untagged
@@ -1004,7 +1005,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 31.556}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -154, y: -30}
+  m_AnchoredPosition: {x: 154, y: -30}
   m_SizeDelta: {x: 228.4, y: 163.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7546169618944450724
@@ -4380,7 +4381,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -15}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -269, y: -38}
+  m_AnchoredPosition: {x: 269, y: -38}
   m_SizeDelta: {x: 228.4, y: 163.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7546169620323002523
@@ -4584,7 +4585,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u80DC\u5229"
+  m_text: "\u51b0\u96ea\u80dc\u5229"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
   m_sharedMaterial: {fileID: -1362382178054292002, guid: 781095ea128f1d64884a9fd28a6cead2,
@@ -5100,7 +5101,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u9886\u53D6"
+  m_text: "\u9886\u53d6\u51b0\u6676"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
   m_sharedMaterial: {fileID: -1362382178054292002, guid: 781095ea128f1d64884a9fd28a6cead2,
@@ -5246,3 +5247,16 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &9000000000000000101
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7235301599855074340}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4e5531b3c8ddba42a2b88fe24ce27d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  delayTime: 2.0

@@ -13,18 +13,18 @@ MonoBehaviour:
   m_Name: Level_02_Wave_Boss
   m_EditorClassIdentifier: 
   IsBossWave: 1
-  WaveCaption: 首领战
+  WaveCaption: 雪怪首领战
   TimeFromPrevWaveToStart: 0
   Duration: 10
   EnemiesOnLevel:
   - Time: 0
     MaxEnemiesCountOnLevel: 1
     EnemiesInLevels:
-    - EnemyName: pineapple
+    - EnemyName: icespikeking
       Percent: 100
   EnemiesBurst:
   - Time: 2
     MaxEnemiesCountOnLevel: 1
     EnemiesInLevels:
-    - EnemyName: pineapple
+    - EnemyName: icespikeking
       Percent: 100

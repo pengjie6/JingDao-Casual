@@ -17,12 +17,12 @@ MonoBehaviour:
     KnivesCount: 1
     Damage: 1
     Cooldown: 5
-    DescriptionInLevelUp: +飞刀
+    DescriptionInLevelUp: +冰晶飞刀
   - Level: 2
     KnivesCount: 2
     Damage: 1
     Cooldown: 5
-    DescriptionInLevelUp: +飞刀
+    DescriptionInLevelUp: +冰晶飞刀
   - Level: 3
     KnivesCount: 2
     Damage: 1
@@ -32,7 +32,7 @@ MonoBehaviour:
     KnivesCount: 3
     Damage: 1
     Cooldown: 3.5
-    DescriptionInLevelUp: +飞刀
+    DescriptionInLevelUp: +冰晶飞刀
   - Level: 5
     KnivesCount: 3
     Damage: 1

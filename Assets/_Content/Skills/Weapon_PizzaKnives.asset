@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Weapon_PizzaKnives
   m_EditorClassIdentifier: 
   _abilityName: pizzaknives
-  _abilityCaption: 披萨刀
-  _abilityDescription: 披萨刀
+  _abilityCaption: 雪轮刀
+  _abilityDescription: 雪轮刀
   _unlockedByDefault: 0
   _abilityIcon: {fileID: 21300000, guid: 1ac935487d0be784bb5a5b928c4d8077, type: 3}
   _weapon: {fileID: 5623018275361908841, guid: 65a93c35c67b46142adf640553cea3ab, type: 3}

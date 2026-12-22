@@ -12,61 +12,61 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2828f4a20b064203bf12a2dc0bf8b166, type: 3}
   m_Name: Level_01_Wave
   m_EditorClassIdentifier: 
-  WaveCaption: 花园
+  WaveCaption: 初雪平原
   TimeFromPrevWaveToStart: 0
   Duration: 200
   EnemiesOnLevel:
   - Time: 0
     MaxEnemiesCountOnLevel: 7
     EnemiesInLevels:
-    - EnemyName: pea
+    - EnemyName: snowball
       Percent: 100
   - Time: 45
     MaxEnemiesCountOnLevel: 12
     EnemiesInLevels:
-    - EnemyName: pea
+    - EnemyName: snowball
       Percent: 80
-    - EnemyName: tomato
+    - EnemyName: snowfruit
       Percent: 20
   - Time: 70
     MaxEnemiesCountOnLevel: 18
     EnemiesInLevels:
-    - EnemyName: tomato
+    - EnemyName: snowfruit
       Percent: 40
-    - EnemyName: pea
+    - EnemyName: snowball
       Percent: 60
   - Time: 110
     MaxEnemiesCountOnLevel: 25
     EnemiesInLevels:
-    - EnemyName: tomato
+    - EnemyName: snowfruit
       Percent: 40
-    - EnemyName: pea
+    - EnemyName: snowball
       Percent: 40
-    - EnemyName: pickle
+    - EnemyName: icepop
       Percent: 20
   - Time: 150
     MaxEnemiesCountOnLevel: 30
     EnemiesInLevels:
-    - EnemyName: tomato
+    - EnemyName: snowfruit
       Percent: 30
-    - EnemyName: pea
+    - EnemyName: snowball
       Percent: 30
-    - EnemyName: pickle
+    - EnemyName: icepop
       Percent: 40
   EnemiesBurst:
   - Time: 90
     MaxEnemiesCountOnLevel: 35
     EnemiesInLevels:
-    - EnemyName: pea
+    - EnemyName: snowball
       Percent: 80
-    - EnemyName: tomato
+    - EnemyName: snowfruit
       Percent: 20
   - Time: 180
     MaxEnemiesCountOnLevel: 60
     EnemiesInLevels:
-    - EnemyName: pea
+    - EnemyName: snowball
       Percent: 30
-    - EnemyName: tomato
+    - EnemyName: snowfruit
       Percent: 50
-    - EnemyName: pickle
+    - EnemyName: icepop
       Percent: 20

@@ -13,13 +13,13 @@ MonoBehaviour:
   m_Name: Level_01_Wave_Boss
   m_EditorClassIdentifier: 
   IsBossWave: 1
-  WaveCaption: 首领战
+  WaveCaption: 雪怪首领战
   TimeFromPrevWaveToStart: 0
   Duration: 10
   EnemiesOnLevel:
   - Time: 0
     MaxEnemiesCountOnLevel: 2
     EnemiesInLevels:
-    - EnemyName: chillipepper
+    - EnemyName: icicleimp
       Percent: 100
   EnemiesBurst: []

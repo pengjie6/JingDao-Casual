@@ -13,20 +13,20 @@ MonoBehaviour:
   m_Name: Level_04_Wave_Boss
   m_EditorClassIdentifier: 
   IsBossWave: 1
-  WaveCaption: 首领战
+  WaveCaption: 雪怪首领战
   TimeFromPrevWaveToStart: 0
   Duration: 10
   EnemiesOnLevel:
   - Time: 0
     MaxEnemiesCountOnLevel: 2
     EnemiesInLevels:
-    - EnemyName: chillipepper_range
+    - EnemyName: icicleimp_range
       Percent: 100
   EnemiesBurst:
   - Time: 2
     MaxEnemiesCountOnLevel: 4
     EnemiesInLevels:
-    - EnemyName: chillipepper_range
+    - EnemyName: icicleimp_range
       Percent: 50
-    - EnemyName: chickenleg_dash
+    - EnemyName: snowbird_dash
       Percent: 50

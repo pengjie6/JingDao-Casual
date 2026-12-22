@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54b69d6f077d4daf95db46a7398fb7e3, type: 3}
   m_Name: Level_03_Western_3
   m_EditorClassIdentifier: 
-  _levelName: Level 3
+  _levelName: 雪原关卡 3
   _levelNumber: 3
-  _levelCaption: 西部
+  _levelCaption: 极光雪峰
   _levelIcon: {fileID: 21300000, guid: 564dba061211f694dabb4e655910086d, type: 3}
   _sceneName: Western
   _progressPerWin: 60

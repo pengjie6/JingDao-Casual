@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Additional Experience Talent
   m_EditorClassIdentifier: 
   _abilityName: experience
-  _abilityCaption: 经验值+
+  _abilityCaption: 冰晶经验+
   _abilityDescription: 
   _unlockedByDefault: 1
   _abilityIcon: {fileID: 21300000, guid: 0b60d4d54ff8046bf9f3a63f6f39723a, type: 3}

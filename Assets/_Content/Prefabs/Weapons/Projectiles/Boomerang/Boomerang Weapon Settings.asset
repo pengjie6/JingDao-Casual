@@ -18,28 +18,28 @@ MonoBehaviour:
     RicochetCount: 4
     Damage: 1
     Cooldown: 4
-    DescriptionInLevelUp: +1 回旋镖
+    DescriptionInLevelUp: +1 雪花回旋镖
   - Level: 2
     BoomerangsCount: 1
     RicochetCount: 6
     Damage: 1
     Cooldown: 4
-    DescriptionInLevelUp: +2 弹射
+    DescriptionInLevelUp: +2 冰弹
   - Level: 3
     BoomerangsCount: 2
     RicochetCount: 6
     Damage: 1
     Cooldown: 4
-    DescriptionInLevelUp: +1 回旋镖
+    DescriptionInLevelUp: +1 雪花回旋镖
   - Level: 4
     BoomerangsCount: 2
     RicochetCount: 8
     Damage: 1
     Cooldown: 3
-    DescriptionInLevelUp: +1 弹射
+    DescriptionInLevelUp: +1 冰弹
   - Level: 5
     BoomerangsCount: 2
     RicochetCount: 8
     Damage: 2
     Cooldown: 3
-    DescriptionInLevelUp: +伤害
+    DescriptionInLevelUp: +冰伤

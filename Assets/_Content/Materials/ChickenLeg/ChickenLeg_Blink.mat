@@ -8,8 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: ChickenLeg_Blink
-  m_Shader: {fileID: -6465566751694194690, guid: c64bf8c869616c74296ca9567847daa7,
-    type: 3}
+  m_Shader: {fileID: 4800000, guid: d04fee9caf3a447292ecee0d7d353ad8, type: 3}
   m_ValidKeywords: []
   m_InvalidKeywords: []
   m_LightmapFlags: 2
@@ -21,6 +20,14 @@ Material:
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: ad7f184a51f61cc4587856601b6808a7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: ad7f184a51f61cc4587856601b6808a7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _TEX:
         m_Texture: {fileID: 2800000, guid: ad7f184a51f61cc4587856601b6808a7, type: 3}
         m_Scale: {x: 1, y: 1}
@@ -44,8 +51,9 @@ Material:
     - _QueueOffset: 0
     - _Smoothness: 0.253
     m_Colors:
+    - _BaseColor: {r: 0.62, g: 0.88, b: 1.0, a: 1}
     - _BlinkColor: {r: 1, g: 1, b: 1, a: 1}
-    - _Color: {r: 0.735849, g: 0.735849, b: 0.735849, a: 1}
+    - _Color: {r: 0.62, g: 0.88, b: 1.0, a: 1}
   m_BuildTextureStacks: []
 --- !u!114 &5028021428429472355
 MonoBehaviour:

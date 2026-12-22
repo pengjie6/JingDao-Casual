@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Weapon_Boomerang
   m_EditorClassIdentifier: 
   _abilityName: Boomerang
-  _abilityCaption: 回旋镖
+  _abilityCaption: 雪花回旋镖
   _abilityDescription: 
   _unlockedByDefault: 0
   _abilityIcon: {fileID: 21300000, guid: e222b60a8b108a3408f98b61f93131b4, type: 3}

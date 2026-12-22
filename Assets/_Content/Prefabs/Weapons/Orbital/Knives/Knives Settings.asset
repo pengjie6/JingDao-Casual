@@ -18,28 +18,28 @@ MonoBehaviour:
     RotationSpeed: -250
     Cooldown: 2
     LifeTime: 4
-    DescriptionInLevelUp: +1 飞刀
+    DescriptionInLevelUp: +1 冰晶飞刀
   - Level: 2
     KnivesCount: 2
     RotationSpeed: -250
     Cooldown: 2
     LifeTime: 5
-    DescriptionInLevelUp: +1 飞刀
+    DescriptionInLevelUp: +1 冰晶飞刀
   - Level: 3
     KnivesCount: 3
     RotationSpeed: -250
     Cooldown: 2
     LifeTime: 6
-    DescriptionInLevelUp: +1 飞刀
+    DescriptionInLevelUp: +1 冰晶飞刀
   - Level: 4
     KnivesCount: 4
     RotationSpeed: -250
     Cooldown: 1.5
     LifeTime: 7
-    DescriptionInLevelUp: +1 飞刀
+    DescriptionInLevelUp: +1 冰晶飞刀
   - Level: 5
     KnivesCount: 5
     RotationSpeed: -300
     Cooldown: 1.5
     LifeTime: 8
-    DescriptionInLevelUp: +1 飞刀
+    DescriptionInLevelUp: +1 冰晶飞刀

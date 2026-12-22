@@ -12,98 +12,98 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2828f4a20b064203bf12a2dc0bf8b166, type: 3}
   m_Name: Level_03_Wave
   m_EditorClassIdentifier: 
-  WaveCaption: 西部
+  WaveCaption: 极光雪峰
   TimeFromPrevWaveToStart: 0
   Duration: 340
   EnemiesOnLevel:
   - Time: 0
     MaxEnemiesCountOnLevel: 7
     EnemiesInLevels:
-    - EnemyName: bean
+    - EnemyName: snowbean
       Percent: 100
   - Time: 45
     MaxEnemiesCountOnLevel: 12
     EnemiesInLevels:
-    - EnemyName: bean
+    - EnemyName: snowbean
       Percent: 80
-    - EnemyName: tomato
+    - EnemyName: snowfruit
       Percent: 20
   - Time: 90
     MaxEnemiesCountOnLevel: 18
     EnemiesInLevels:
-    - EnemyName: bean
+    - EnemyName: snowbean
       Percent: 40
-    - EnemyName: tomato
+    - EnemyName: snowfruit
       Percent: 60
   - Time: 150
     MaxEnemiesCountOnLevel: 25
     EnemiesInLevels:
-    - EnemyName: bean
+    - EnemyName: snowbean
       Percent: 45
-    - EnemyName: tomato
+    - EnemyName: snowfruit
       Percent: 35
-    - EnemyName: onion_dash
+    - EnemyName: snowpuff_dash
       Percent: 10
-    - EnemyName: onion
+    - EnemyName: snowpuff
       Percent: 10
   - Time: 200
     MaxEnemiesCountOnLevel: 35
     EnemiesInLevels:
-    - EnemyName: onion_dash
+    - EnemyName: snowpuff_dash
       Percent: 10
-    - EnemyName: bean
+    - EnemyName: snowbean
       Percent: 40
-    - EnemyName: tomato
+    - EnemyName: snowfruit
       Percent: 40
-    - EnemyName: carrot
+    - EnemyName: frostcone
       Percent: 10
   - Time: 250
     MaxEnemiesCountOnLevel: 45
     EnemiesInLevels:
-    - EnemyName: carrot
+    - EnemyName: frostcone
       Percent: 15
-    - EnemyName: bean
+    - EnemyName: snowbean
       Percent: 30
-    - EnemyName: onion
+    - EnemyName: snowpuff
       Percent: 20
-    - EnemyName: tomato
+    - EnemyName: snowfruit
       Percent: 25
-    - EnemyName: onion_dash
+    - EnemyName: snowpuff_dash
       Percent: 10
   - Time: 320
     MaxEnemiesCountOnLevel: 1
     EnemiesInLevels:
-    - EnemyName: onion
+    - EnemyName: snowpuff
       Percent: 100
   EnemiesBurst:
   - Time: 100
     MaxEnemiesCountOnLevel: 40
     EnemiesInLevels:
-    - EnemyName: bean
+    - EnemyName: snowbean
       Percent: 80
-    - EnemyName: onion_dash
+    - EnemyName: snowpuff_dash
       Percent: 10
-    - EnemyName: onion
+    - EnemyName: snowpuff
       Percent: 10
   - Time: 220
     MaxEnemiesCountOnLevel: 60
     EnemiesInLevels:
-    - EnemyName: bean
+    - EnemyName: snowbean
       Percent: 50
-    - EnemyName: tomato
+    - EnemyName: snowfruit
       Percent: 20
-    - EnemyName: carrot
+    - EnemyName: frostcone
       Percent: 10
-    - EnemyName: onion_dash
+    - EnemyName: snowpuff_dash
       Percent: 15
   - Time: 310
     MaxEnemiesCountOnLevel: 40
     EnemiesInLevels:
-    - EnemyName: onion
+    - EnemyName: snowpuff
       Percent: 30
-    - EnemyName: carrot
+    - EnemyName: frostcone
       Percent: 20
-    - EnemyName: bean
+    - EnemyName: snowbean
       Percent: 30
-    - EnemyName: onion_dash
+    - EnemyName: snowpuff_dash
       Percent: 20

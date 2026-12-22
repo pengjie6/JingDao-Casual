@@ -17,7 +17,7 @@ MonoBehaviour:
     Damage: 1
     LifeTime: 5
     Cooldown: 7
-    DescriptionInLevelUp: + 无人机
+    DescriptionInLevelUp: + 冰晶无人机
   - Level: 2
     Damage: 1
     LifeTime: 7
@@ -32,7 +32,7 @@ MonoBehaviour:
     Damage: 2
     LifeTime: 8
     Cooldown: 6
-    DescriptionInLevelUp: + 伤害
+    DescriptionInLevelUp: + 冰伤
   - Level: 5
     Damage: 2
     LifeTime: 10

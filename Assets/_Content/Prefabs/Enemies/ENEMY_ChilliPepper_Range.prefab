@@ -155,7 +155,7 @@ GameObject:
   - component: {fileID: 8597695511295883407}
   - component: {fileID: 8597695511295884050}
   m_Layer: 0
-  m_Name: ENEMY_ChilliPepper_Range
+  m_Name: ENEMY_Icicleimp_Range
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -263,7 +263,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 202d5cd8a1434f3ca141472e9d40df7b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _enemyId: chillipepper_range
+  _enemyId: icicleimp_range
   _hitParticleSystem: {fileID: 6990013078269288230, guid: 54e74a3ff9b393c499fd3c63ccd43763,
     type: 3}
   _deathParticleSystem: {fileID: 8066717255290394439, guid: fb576b52cd98a7045ad74f57fbc10217,
@@ -652,7 +652,7 @@ MonoBehaviour:
           TargetBPM: 120
         Owner: {fileID: 8597695511295883695}
         DebugActive: 0
-        _enemyId: chillipepper
+        _enemyId: icicleimp
 --- !u!1 &8597695511295884089
 GameObject:
   m_ObjectHideFlags: 0
@@ -958,7 +958,7 @@ MonoBehaviour:
           TargetBPM: 120
         Owner: {fileID: 8597695511295883696}
         DebugActive: 0
-        _enemyId: chillipepper
+        _enemyId: icicleimp
 --- !u!1001 &4717794482074827097
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1044,6 +1044,21 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 3dae5d9a9cc6b5e43831dcaa6d515228,
         type: 3}
       propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 735f6c1d4fe187c4186ff37ebe0a7175, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 3dae5d9a9cc6b5e43831dcaa6d515228,
+        type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 735f6c1d4fe187c4186ff37ebe0a7175, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 3dae5d9a9cc6b5e43831dcaa6d515228,
+        type: 3}
+      propertyPath: m_Materials.Array.data[2]
+      value: 
+      objectReference: {fileID: 2100000, guid: 735f6c1d4fe187c4186ff37ebe0a7175, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 3dae5d9a9cc6b5e43831dcaa6d515228,
+        type: 3}
+      propertyPath: m_Materials.Array.data[3]
       value: 
       objectReference: {fileID: 2100000, guid: 735f6c1d4fe187c4186ff37ebe0a7175, type: 2}
     - target: {fileID: 919132149155446097, guid: 3dae5d9a9cc6b5e43831dcaa6d515228,

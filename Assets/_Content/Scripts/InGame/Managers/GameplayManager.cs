@@ -122,7 +122,8 @@ namespace _Content.InGame.Managers
 				Destroy(expGem.gameObject);
 			}
 
-			Destroy(_character.gameObject);
+			if (_character != null)
+				Destroy(_character.gameObject);
 			EnemyManager.Instance.Deinitialize();
 		}
 
